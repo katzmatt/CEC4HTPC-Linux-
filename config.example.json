@@ -1,0 +1,14 @@
+{
+  "hdmi_input": "3000",
+  "adapter_hdmi_port": 3,
+  "startup_delay_seconds": 2,
+  "startup_retry_count": 2,
+  "startup_retry_interval_seconds": 3,
+  "resume_retry_count": 4,
+  "resume_retry_interval_seconds": 3,
+  "power_on_at_startup": true,
+  "standby_on_shutdown": true,
+  "standby_on_sleep": true,
+  "wake_on_resume": true,
+  "allow_tv_to_wake_pc": false
+}

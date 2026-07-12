@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"name": "libcec",
+			"path": "../libcec"
+		}
+	],
+	"settings": {}
+}
