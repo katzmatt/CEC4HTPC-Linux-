@@ -1,8 +1,6 @@
 # CEC4HTPC (Linux)
 
-Headless CEC automation for a Linux HTPC. Runs as a background service (plus an optional manual GUI remote) and automatically controls your TV over HDMI-CEC using the [Pulse-Eight USB-CEC Adapter](https://www.pulse-eight.com/p/104/usb-hdmi-cec-adapter). Linux port of CECRemote / CEC4HTPC (Windows) — works on **Arch Linux** and on **Debian and Debian-based distributions** (Ubuntu, Linux Mint, etc.); `install-deps.sh` auto-detects which one you're on.
-
-Both apps use libCEC's native Python bindings (the `cec` module) directly — no `cec-client` subprocess, no log-scraping — unlike the Windows version, which has to shell out to `cec-client.exe` since the Windows Python bindings only ever supported Python 2.
+CEC automation for a Linux HTPC. Runs as a background service (plus an optional manual GUI remote) and automatically controls your TV over HDMI-CEC using the [Pulse-Eight USB-CEC Adapter](https://www.pulse-eight.com/p/104/usb-hdmi-cec-adapter). Linux port of CECRemote / CEC4HTPC (Windows) — works on **Arch Linux** and on **Debian and Debian-based distributions** (Ubuntu, CachyOS, etc.); `install-deps.sh` auto-detects which one you're on.
 
 > [!WARNING]
 > Every part of this project _HEAVILY_ used LLMs. This project is by no means perfect, but it works very well in my own testing*
@@ -18,7 +16,7 @@ Both apps use libCEC's native Python bindings (the `cec` module) directly — no
 | **Sleep / Resume** | Standbys the TV on sleep; reconnects and reclaims the input on resume. |
 | **Manual Remote** | Standalone `virtual_remote.py` GUI for power, volume, HDMI input switching, and a bus scan — reuses the tray app's live connection when it's already running. |
 | **System Tray** | Power On / Standby / HDMI Input / Reconnect Adapter controls and an **Open CEC Remote** shortcut. Relies on your desktop hosting `org.freedesktop.StatusNotifierItem` icons — see [Requirements](#requirements). |
-| **Volume Control** | ⚠️ **Not ported** — see [Not Yet Ported](#not-yet-ported). Use the tray/remote's Vol +/−/Mute buttons instead. |
+| **Keyboard Volume Control** | ⚠️ **Not Implemented** — see [Not Yet Ported](#not-yet-ported). Use the tray/remote's Vol +/−/Mute buttons instead. |
 
 ---
 
